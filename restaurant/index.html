@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dar El Yasmine, restaurant tunisien.">
+  <title>Dar El Yasmine | Restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="script/resto.js" defer></script>
+</head>
+
+<body>
+<header class="site-header" id="accueil">
+  <nav class="navbar container" aria-label="Navigation principale">
+    <a class="brand" href="#accueil">
+      <span class="brand-mark" aria-hidden="true">د</span>
+      <span>Dar <strong>El Yasmine</strong>
+        <small>CUISINE TUNISIENNE</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" type="button"
+      aria-label="Ouvrir le menu" aria-expanded="false"
+      aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a class="nav-link" href="#accueil">Accueil</a></li>
+      <li><a class="nav-link" href="#carte">Notre carte</a></li>
+      <li><a class="nav-link" href="#apropos">À propos</a></li>
+      <li><a class="nav-link nav-cta" href="#reservation">Réserver une table</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-content">
+    <div>
+      <p class="eyebrow">✦ LE GOÛT DE LA TRADITION</p>
+      <h1>Un voyage de saveurs <em>au cœur de la Tunisie.</em></h1>
+      <p class="hero-description">
+        Des recettes authentiques, des produits frais et une ambiance chaleureuse.
+        Bienvenue chez vous.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#carte">Découvrir la carte ↗</a>
+        <a class="text-link" href="#reservation">Réserver une table</a>
+      </div>
+      <p class="hero-note">✧ Fait maison avec amour, chaque jour.</p>
+    </div>
+
+    <img src="images/Restaurant tunisien Dar El Yasmine au crépuscule.png" alt="image de resto" class="hero">
+    
+
+  <div class="container hero-bottom">
+    <span>01 — AUTHENTICITÉ</span>
+    <span>02 — FRAÎCHEUR</span>
+    <span>03 — CONVIVIALITÉ</span>
+  </div>
+</section>
+
+<section class="section-padding" id="carte">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">✦ NOTRE SÉLECTION</p>
+        <h2>La carte <em>du moment</em></h2>
+      </div>
+      <p>Une cuisine généreuse inspirée de nos traditions,
+        préparée avec des ingrédients soigneusement choisis.</p>
+    </div>
+
+    <p class="category-label">✦ LES INCONTOURNABLES</p>
+
+    <div class="dish-grid">
+
+      <article class="dish-card">
+        <img class="dish-photo" src="images/kosksi.png" alt="Couscous tunisien">
+        <div class="dish-info">
+          <div class="dish-title">
+            <h3>Couscous tunisien</h3><strong>22 DT</strong>
+          </div>
+          <p>Semoule légère, légumes de saison et sauce traditionnelle.</p>
+          <span class="dish-tag">SPÉCIALITÉ MAISON</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img class="dish-photo" src="images/brika.png" alt="Brik à l'œuf">
+        <div class="dish-info">
+          <div class="dish-title">
+            <h3>Brik à l'œuf</h3><strong>8 DT</strong>
+          </div>
+          <p>Feuille croustillante, œuf, thon, persil et citron.</p>
+          <span class="dish-tag">ENTRÉE</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img class="dish-photo" src="images/lablebi.png" alt="Lablabi tunisien">
+        <div class="dish-info">
+          <div class="dish-title">
+            <h3>Lablabi</h3><strong>12 DT</strong>
+          </div>
+          <p>Pois chiches mijotés, pain, cumin et harissa.</p>
+          <span class="dish-tag">TRADITIONNEL</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img class="dish-photo" src="images/ojja.png" alt="Ojja merguez">
+        <div class="dish-info">
+          <div class="dish-title">
+            <h3>Ojja merguez</h3><strong>18 DT</strong>
+          </div>
+          <p>Tomates mijotées, poivrons, œufs et merguez.</p>
+          <span class="dish-tag">PLAT CHAUD</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img class="dish-photo" src="images/slata mechweya.jpg" alt="Salade méchouia">
+        <div class="dish-info">
+          <div class="dish-title">
+            <h3>Salade méchouia</h3><strong>10 DT</strong>
+          </div>
+          <p>Légumes grillés, huile d'olive, thon et olives.</p>
+          <span class="dish-tag">ENTRÉE FRAÎCHE</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img class="dish-photo" src="images/Assida-Zgougou.jpg" alt="Assida zgougou">
+        <div class="dish-info">
+          <div class="dish-title">
+            <h3>Assida zgougou</h3><strong>9 DT</strong>
+          </div>
+          <p>Crème de graines de pin d'Alep et fruits secs.</p>
+          <span class="dish-tag">DESSERT</span>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="menu-note">
+      * Prix indicatifs en dinars tunisiens (DT), modifiables selon vos choix.
+    </p>
+  </div>
+</section>
+
+<section class="about-section section-padding" id="apropos">
+  <div class="container about-layout">
+      <img src="images/Terrasse tunisienne au crépuscule.png"
+     alt="Restaurant Dar El Yasmine"
+     class="hero-photo">
+
+    <div class="about-copy">
+      <p class="eyebrow">✦ NOTRE HISTOIRE</p>
+      <h2>La tradition tunisienne, <em>comme à la maison.</em></h2>
+      <p>Dar El Yasmine est un restaurant imaginaire inspiré par la richesse
+        de la cuisine tunisienne. Notre idée : partager des plats généreux,
+        des recettes transmises et le plaisir de se retrouver autour d'une bonne table.</p>
+      <p>Chaque assiette célèbre les saveurs locales, les épices et la convivialité
+        qui font le charme de notre cuisine.</p>
+      <a class="text-link" href="#reservation">Venez nous rendre visite ↗</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-padding" id="reservation">
+  <div class="container reservation-layout">
+
+    <div class="reservation-copy">
+      <p class="eyebrow">✦ UN MOMENT À PARTAGER</p>
+      <h2>Réservez votre <em>table.</em></h2>
+      <p>Envie d'un déjeuner en famille ou d'un dîner entre amis ?
+        Remplissez le formulaire et préparez-vous à savourer.</p>
+
+      <div class="contact-line">
+        <span>☎</span>
+        <div><small>TÉLÉPHONE</small><strong>+216 71 000 000</strong></div>
+      </div>
+
+      <div class="contact-line">
+        <span>⌖</span>
+        <div><small>ADRESSE</small><strong>La Manouba, Tunisie</strong></div>
+      </div>
+    </div>
+
+    <form class="reservation-form" id="reservation-form" novalidate>
+      <h3>Demande de réservation</h3>
+      <p class="form-intro">Les champs marqués d'un * sont obligatoires.</p>
+
+      <div class="form-group">
+        <label for="customer-name">Nom complet *</label>
+        <input type="text" id="customer-name" name="name"
+          placeholder="Votre nom" required minlength="2"
+          maxlength="60" autocomplete="name">
+        <small class="field-error" id="name-error"></small>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="reservation-date">Date *</label>
+          <input type="date" id="reservation-date" name="date" required>
+          <small class="field-error" id="date-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Nombre de personnes *</label>
+          <select id="guests" name="guests" required>
+            <option value="">Choisir</option>
+            <option value="1">1 personne</option>
+            <option value="2">2 personnes</option>
+            <option value="3">3 personnes</option>
+            <option value="4">4 personnes</option>
+            <option value="5">5 personnes</option>
+            <option value="6">6 personnes</option>
+            <option value="7">7 personnes</option>
+            <option value="8">8 personnes</option>
+          </select>
+          <small class="field-error" id="guests-error"></small>
+        </div>
+      </div>
+
+      <button class="button button-primary submit-button" type="submit">
+        Envoyer la demande ↗
+      </button>
+      <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      <p class="form-disclaimer">Démo pédagogique : aucune réservation réelle n'est envoyée.</p>
+    </form>
+
+<!-- Historique des réservations -->
+<div class="reservation-history">
+    <h3>Historique des réservations</h3>
+    <p>Retrouvez et gérez vos réservations.</p>
+
+    <div id="reservation-list">
+        <!-- Les réservations seront affichées ici par JavaScript -->
+    </div>
+</div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div>
+      <a class="brand brand-light" href="#accueil">
+        <span class="brand-mark">د</span>
+        <span>Dar <strong>El Yasmine</strong><small>CUISINE TUNISIENNE</small></span>
+      </a>
+      <p>Le plaisir de partager les bonnes choses.</p>
+    </div>
+
+    <div>
+      <h3>Horaires</h3>
+      <p>Mardi – Dimanche<br>
+        12h00 – 15h00<br>
+        19h00 – 23h00<br>
+        <span class="closed">Lundi : fermé</span>
+      </p>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>+216 71 000 000<br>
+        contact@darelyasmine.tn<br>
+        La Manouba, Tunisie
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© 2026 Dar El Yasmine.</span>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
