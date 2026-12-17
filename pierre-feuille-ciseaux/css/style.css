@@ -1,0 +1,159 @@
+/* Couleurs du jeu */
+:root {
+  --fond: #1f3a5f;
+  --carte: #ffffff;
+  --texte: #14213d;
+  --accent: #ffc43d;
+  --gagne: #176b3a;
+  --perdu: #b3261e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 1rem;
+  background: var(--fond);
+  color: var(--carte);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  text-align: center;
+}
+
+header,
+main,
+footer {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 6vw, 2.5rem);
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Scores : deux colonnes */
+.scores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.scores output {
+  display: block;
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.arene,
+.historique {
+  padding: 1.5rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+  background: var(--carte);
+  color: var(--texte);
+}
+
+/* Boutons de choix */
+.choix {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+button {
+  font: inherit;
+  font-weight: bold;
+  color: var(--texte);
+  cursor: pointer;
+  border: 2px solid var(--texte);
+  border-radius: 0.75rem;
+}
+
+button:focus-visible {
+  outline: 4px solid #1a73e8;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.choix button {
+  flex: 1;
+  padding: 1rem;
+  background: var(--accent);
+  transition: transform 0.2s;
+}
+
+.choix span {
+  display: block;
+  font-size: 3rem;
+}
+
+.choix button:hover:enabled {
+  transform: translateY(-4px);
+}
+
+.resultat {
+  margin: 1.5rem 0;
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.resultat.gagne {
+  color: var(--gagne);
+}
+
+.resultat.perdu {
+  color: var(--perdu);
+}
+
+.resultat.animation {
+  animation: apparition 0.4s ease-out;
+}
+
+@keyframes apparition {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}
+
+.reinitialiser {
+  padding: 0.6rem 1.2rem;
+  background: var(--carte);
+}
+
+.historique ol {
+  list-style-position: inside;
+  line-height: 1.8;
+}
+
+/* Tablette et ordinateur : boutons côte à côte */
+@media (min-width: 600px) {
+  .choix {
+    flex-direction: row;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
