@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur d’unités et de devises</title>
+  <meta name="description" content="Convertissez des longueurs, des masses, des températures et des devises (TND, EUR, USD, GBP).">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <h1>Convertisseur</h1>
+    <p>Longueurs, masses, températures et devises.</p>
+  </header>
+
+  <main>
+    <form id="formulaire" class="convertisseur" novalidate>
+
+      <fieldset class="categories">
+        <legend>Que voulez-vous convertir ?</legend>
+        <div class="categories__choix" id="categories">
+          <!-- Les catégories sont générées par js/script.js -->
+        </div>
+      </fieldset>
+
+      <div class="saisie">
+        <div class="champ champ--valeur">
+          <label for="valeur">Valeur à convertir</label>
+          <input type="text" id="valeur" name="valeur" inputmode="decimal"
+                 autocomplete="off" value="1" aria-describedby="erreur">
+        </div>
+
+        <div class="champ">
+          <label for="unite-depart">De</label>
+          <select id="unite-depart" name="unite-depart"></select>
+        </div>
+
+        <button type="button" id="inverser" class="inverser"
+                aria-label="Inverser l’unité de départ et l’unité d’arrivée">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"
+                  fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div class="champ">
+          <label for="unite-arrivee">Vers</label>
+          <select id="unite-arrivee" name="unite-arrivee"></select>
+        </div>
+      </div>
+
+      <p id="erreur" class="erreur" role="alert"></p>
+
+      <section class="resultat" aria-labelledby="titre-resultat">
+        <h2 id="titre-resultat">Résultat</h2>
+        <p id="resultat-valeur" class="resultat__valeur" aria-live="polite">—</p>
+        <p id="resultat-detail" class="resultat__detail"></p>
+      </section>
+
+      <p id="note" class="note"></p>
+    </form>
+  </main>
+
+  <footer class="pied">
+    <p>TP Programmation Web – ESEN La Manouba</p>
+  </footer>
+</body>
+</html>

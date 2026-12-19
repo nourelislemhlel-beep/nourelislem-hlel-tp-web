@@ -1,47 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>To-Do List</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes projets Web</title>
 </head>
 <body>
-  <header class="site-header">
-    <h1>Mes tâches</h1>
-    <p>Ce qu’il reste à faire, rien de plus.</p>
-  </header>
 
-  <main class="todo">
-    <section aria-labelledby="titre-ajout">
-      <h2 id="titre-ajout" class="visually-hidden">Ajouter une tâche</h2>
-      <form id="task-form" class="task-form" novalidate>
-        <label for="task-input" class="visually-hidden">Nouvelle tâche</label>
-        <input type="text" id="task-input" name="task" placeholder="Ex. : réviser le chapitre 3" maxlength="120" autocomplete="off">
-        <button type="submit" class="btn btn-primary">Ajouter</button>
-      </form>
-      <p id="form-error" class="form-error" role="alert" hidden></p>
-    </section>
+    <h1>Nour El Islem Hlel</h1>
 
-    <section aria-labelledby="titre-liste">
-      <h2 id="titre-liste" class="visually-hidden">Liste des tâches</h2>
+    <h2>Filière : Business Intelligence</h2>
 
-      <nav class="filters" aria-label="Filtrer les tâches">
-        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Toutes</button>
-        <button type="button" class="filter" data-filter="active" aria-pressed="false">Actives</button>
-        <button type="button" class="filter" data-filter="done" aria-pressed="false">Terminées</button>
-      </nav>
+    <h3>Mes projets réalisés</h3>
 
-      <ul id="task-list" class="task-list"></ul>
-      <p id="empty-message" class="empty" hidden></p>
-    </section>
-  </main>
+    <ul>
+        <li>
+            <a href="restaurant/index.html">
+                Dar El Yasmine - Site web restaurant
+            </a>
+        
+        </li>
+        <li>       <a href="pierre-feuille-ciseaux/index.html" > pierre-feuille-ciseaux</a>    </li>
+        <li> 
+            <a href="convertisseur/index.html">  Convertisseur  </a>   
+        </li>
+    </ul>
 
-  <footer class="todo-footer">
-    <p id="counter" aria-live="polite"></p>
-    <button type="button" id="clear-done" class="btn btn-ghost">Supprimer les terminées</button>
-  </footer>
-
-  <script src="js/script.js"></script>
 </body>
 </html>
