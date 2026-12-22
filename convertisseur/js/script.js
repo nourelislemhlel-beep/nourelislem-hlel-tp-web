@@ -1,11 +1,11 @@
 "use strict";
 
-/* ==========================================================
+/* 
    Convertisseur d'unités et de devises
    Principe : chaque valeur est d'abord convertie vers une
    unité de base (mètre, kilogramme, kelvin, dinar), puis de
    cette unité de base vers l'unité d'arrivée.
-   ========================================================== */
+    */
 
 /** Crée une unité proportionnelle à l'unité de base (facteur multiplicatif). */
 function uniteProportionnelle(nom, facteur) {
@@ -16,7 +16,7 @@ function uniteProportionnelle(nom, facteur) {
   };
 }
 
-/* ---------- Données ---------- */
+/*  Données  */
 
 /** Taux indicatifs : 1 unité = X dinars tunisiens (TND). À modifier au besoin. */
 const TAUX_TND = {
