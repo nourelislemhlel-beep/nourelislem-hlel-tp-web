@@ -13,11 +13,11 @@
 ## 🌐 Live Website
 
 <p align="center">
-  <a href="https://nourelislemhlel-beep.github.io/nourelislem-hlel-tp-web/">
-    🚀 **Explore All Projects**
+  <a href="https://nourelislemhlel-beep.github.io/nourelislem-hlel-tp-web/"
+     target="_blank">
+    🚀 Explore All Projects
   </a>
 </p>
-
 ## 📂 Projects Overview
 
 | # | Project | Description | Live Demo |
